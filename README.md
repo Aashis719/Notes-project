@@ -1,6 +1,7 @@
 # Notes App
 
-A simple and minimal note-taking web application built with React and Tailwind CSS.
+## PutNotes
+ A simple and minimal note-taking web application built with React and Tailwind CSS.
 
 ## Features
 

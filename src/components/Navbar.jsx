@@ -19,7 +19,7 @@ export default function Navbar({ search, setSearch, onMenuClick }) {
         </img>
         </div>
         <span className="font-semibold text-sm tracking-tight text-gray-900">
-          MyNotes
+          PutNotes
         </span>
       </div>
 
